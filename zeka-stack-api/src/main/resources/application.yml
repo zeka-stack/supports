@@ -175,7 +175,7 @@ monitor:
       name: AI Proxy
       type: gateway
       group: homelab.gateways
-      host: 2.0.0.1
+      host: 10.66.111.1
       check-type: ping
     # --- Homelab Compute ---
     - id: mac-studio-m2ultra
