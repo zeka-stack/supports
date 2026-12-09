@@ -143,4 +143,4 @@ Production deployment via `deploy.sh`:
 ## Related Projects
 
 - **[zeka-stack-api](../zeka-stack-api)** - Backend API service (port 8080)
-- **[intelli-ai-javadoc](../../zeka-idea-plugin/intelli-ai-javadoc)** - Javadoc plugin
+- **[intelli-ai-javadoc](https://github.com/zeka-stack/zeka-idea-plugin/tree/main/intelli-ai-javadoc)** - Javadoc plugin

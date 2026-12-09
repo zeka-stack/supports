@@ -251,7 +251,7 @@ VITE_FEEDBACK_SECRET=
 ## 相关项目
 
 - **[zeka-stack-api](../zeka-stack-api)** - 后端 API 服务
-- **[intelli-ai-javadoc](../../zeka-idea-plugin/intelli-ai-javadoc)** - Javadoc 插件
+- **[intelli-ai-javadoc](https://github.com/zeka-stack/zeka-idea-plugin/tree/main/intelli-ai-javadoc)** - Javadoc 插件
 - **[Zeka Stack](../../)** - Zeka Stack 主仓库
 
 ---

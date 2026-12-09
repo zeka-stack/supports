@@ -21,7 +21,7 @@ SKIP = {".git", "target", "node_modules", ".vitepress", "bin", "__pycache__",
         ".idea", ".cursor", ".claude", ".codex", "dist", "build", ".venv"}
 ROOTS = ["arco-meta", "blen-kernel", "cubo-starter", "cubo-starter-examples",
          "domi-suite", "eiko-orch", "felo-space", "supports",
-         "zeka-idea-plugin", "zeka-stack.github.io", "docs"]
+         "zeka-stack.github.io", "docs"]
 PUBLIC_ROOTS = set(ROOTS[:3] + ["domi-suite", "eiko-orch", "felo-space"])
 
 
